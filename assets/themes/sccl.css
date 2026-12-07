@@ -210,12 +210,15 @@ html {
 }
 
 blockquote {
-    border-left-color: var(--accent);
-    background: var(--code-bg);
+    border: none;
+    background: #272c36;
+    box-shadow: none;
 }
 
 pre {
-    border: 1px solid var(--border);
+    border: none;
+    background: #272c36;
+    box-shadow: none;
 }
 
 img {
