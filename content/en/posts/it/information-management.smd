@@ -1,0 +1,207 @@
+---
+.custom = .{ .shitpost_rate = 0, .auto_translated = true },
+.title = "information management",
+.description = "info management, management of management, outsourcing thinking, on-demand representations, what's up with web1/web2/web3, knowledge proxy, abstractions, granularity and context-dependent atomicity of info, decomposition of thoughts, embeddings, what are we even optimizing here?",
+.date = .date("2026-12-07T00:00:00"),
+.layout = "page.shtml",
+.tags = ["it"],
+---
+
+> *this isn't a read about notes-methodologies, the internet-social media, neural nets-datasets - it's just some letters to think about that make no sense and provide no answers.*
+
+every now and then i find myself pondering how to actually manage info properly.
+
+over some period of time a decent amount of notes/thoughts/goals
+etc. piles up - along with that comes the need to somehow sort/organize them,
+occasionally refactor things cuz something doesn't quite work for you anymore,
+and after refactoring - you refactor again and so on ad infinitum. - yet it doesn't really
+feel like with each iteration of refactoring the model gets any closer to some
+ideal form of representing/organizing info.
+
+
+the whole idea of splitting info into tasks/goals/notes/ideas etc. is kinda questionable to begin with.
+
+: say, a task is either based on some info or linked to some info, but ultimately it's info itself - it just
+implies the need to perform some action(s) within a certain context.
+and as that context changes, a task may cease to be a task - become, say, a solution/note,
+while the info itself remains relevant. -- and all of this works the other way around too.
+
+
+by that logic, isn't the existence of all sorts of kanbans/todo lists/notes/calendars etc. as separate tools questionable?
+these are literally different representations of the same info, rather than actually different types of info requiring different storage formats.
+
+
+why the fuck even define the structure of info at the point of writing it down, when your understanding of that info and its interrelations is still a work in progress?
+
+# # management of management
+
+if these categories are just states of info within a context (and the same info can simultaneously exist in different states within different contexts) -
+then when refactoring, it's seemingly the representation that changes rather than the info itself, and that representation is based on our understanding of the info and its interrelations.
+on top of that, the process of refactoring itself is to some extent a process of thinking the info over,
+during which new connections, new thoughts/tasks/notes may emerge, and relevance, completeness, depth etc. get reconsidered.
+
+\- which is all pretty fucking cool!
+
+, but there's a catch.
+
+: the ratio of effort spent working with info to effort spent maintaining the model used to organize it.
+
+? how much overhead of a given abstraction over info is justified by the benefits of the abstraction itself?
+
+reminds me of the whole project management meme - [govno.works](https://web.archive.org/web/20250426220554/https://govno.works/) and other classics. *(the site died a couple of years ago - web archive link)*
+
+when introducing all sorts of methodologies/tools to optimize some activity - you're kinda introducing yet another activity which itself needs to be managed somehow.
+
+something +- similar happens with info management - as the amount of info grows, working with the info itself gets more complicated, as does keeping whatever model you've come up with up to date,
+and the need for the latter may arise without any changes to the info itself - simply due to a change in how the person maintaining it understands it, or a change in context...
+
+# # outsourcing of management
+
+these days we can put neural nets to work - say, outsource some of the structuring/indexing/linking/maintenance... to them -
+potentially eliminating the need to explicitly define the structure of info at the point of writing it down - its representation could be generated on demand, based on the context in which the info is being accessed via a personal agent??
+
+but going back to the earlier idea - refactoring triggers the very process of thinking the info over. by outsourcing the former - we're potentially outsourcing part of the latter too.
+even if you manage to wrap your head around the structure - old thoughts may remain untouched when they could've been reconsidered, perhaps leading to new conclusions and connections.
+and if you fail to wrap your head around this new, partly foreign structure - navigating it becomes harder, to the point where even pulling info via agents - it gets hard to formulate proper requests and whatnot.
+\- when in more *traditional* models of info storage this whole mental picture usually forms
+during the very refactoring sessions we're trying to get rid of for the sake of optimization - the model of organization ends up being based on something other than our own understanding,
+being an interpretation by a neural net, with all its hallucinations and weird constructs, and its own lack of understanding of certain connections and context.
+where the overhead doesn't disappear - it partly shifts from maintaining the model of info organization to interacting with someone else's interpretation of that info and verifying said interpretation,
+possibly making our overall understanding worse - i.e. neural nets are a shitty approach with their own gotchas.
+
+and even if we abstract away from the current imperfections of AI, assuming that the agent's interpretation of the info perfectly matches the one
+we could've arrived at through managing the info ourselves - getting the result of thinking something over != actually thinking it over.
+
+so turns out outsourcing to neural nets isn't to blame - the problem is that the byproduct of the activity being outsourced is no less valuable than its direct result.
+
+the very idea of on-demand representations of info outside the context of neural nets is also interesting - how necessary is it even to have a persistent model of info organization,
+if the need for a particular representation is determined by the context in which we interact with that info?
+
+# # information abstraction
+
+to what extent should the model of info organization even be an integral part of its storage model?, when changing one often implies having to change the other.
+
+going back to kanbans/todo lists/notes - why can't all of these exist as different interfaces interacting with the same info? - on a basic level, kinda like canvas in obsidian,
+which lets you stick notes onto a board and draw some stuff around them - but on a broader and deeper level.
+
+: then we could mess around with the organization of info without morphing the info itself to fit yet another model we've come up with.
+
+? but then how separable is info from the structure it lives in in the first place?
+
+, when the structure of info and the connections themselves are info too
+
+like, decomposing some text into individual thoughts may cause us to lose some of the info that was contained in the way those thoughts were connected, rather than in the thoughts themselves. - and conversely, messing around with the organization of those same thoughts may generate more thoughts.
+
+turns out a representation of info itself contains info that may be absent from other representations.
+(from the example above - canvas in obsidian introduces new info that's hard to reflect in other representations).
+
+and if the initial problem was the need to constantly refactor the model of info organization - then mb instead of heading towards some optimal model,
+we should be trying to minimize the overhead of having/modifying/coexisting with different models over the same info?
+
+# # information granularity
+
+heading towards minimizing overhead and standardization - you run into the issue of info granularity - if we're gonna split thoughts into little atoms - we somehow need to determine the size of the atomic unit of info that further abstractions are built upon.
+
+the atomicity of info itself is somewhat context-dependent - something perceived as a standalone entity within one context may be an entire dataset within another.
+
+... like there could be a big note that's a perfectly standalone unit within one representation, but within another - you could break it down into smaller objects and manage the links between them. -
+and at the time of writing that note you might not even anticipate such a use case.
+
+? and what's the price of info reusability?
+
+like we could break all our info down into granular units, which should give us more flexibility in terms of building new abstractions -
+but then instead of managing, say, a hundred notes, we'd have to manage a thousand individual thoughts and the connections between them,
+while trying not to lose the info contained in the notes themselves (if any of this is even possible)
+
+:? management of management for the sake of optimization all over again?
+
+, and on top of that - at the point of writing info down it's impossible to predict all future use cases and determine an appropriate granularity for its storage accordingly, when you can't just squeeze or stretch any piece of info to fit some universal size.
+
+\- which again limits the ways we can interact with the info later on, based on our current understanding of it.
+
+# # extreme granularity
+
+if we try messing around with the size of the atom when breaking info down - we could decompose it all the way down to individual words,
+and dropping all the connections - we'd end up with just a dictionary, and if we keep decomposing - we'll get to the alphabet.
+
+/ similarly, we could go all the way in the opposite direction, where an atomic unit of info is an entire book encapsulating a massive amount of thoughts and connections between them.
+\- as these entities pile up we end up with more and more duplicated info, where the same thought exists within n different books in its own local context, while connections between thoughts from different books remain implicit.
+
+by changing the size of the atom we're in a sense just redistributing the complexity of info organization between the entities themselves and the connections between them.
+
+and in come neural nets with their concept of embeddings
+
+, where entities are represented as vectors in a multidimensional space, and their relative positions can reflect, among other things, semantic relationships between them屁股
+which is why weaker/older models may slip into another language, cuz say the english and chinese versions of a word were really close to each other in terms of coordinates.
+
+
+ofc this kind of representation of info is inherently human-unreadable, and a human needs some sort of interface to interact with it, which could be an agent.
+
+but what's interesting is the very existence of models whose efficiency/optimality depends on who's actually interacting with them.
+
+# # web as a dataset
+
+moving away from personal info spaces, we can take a look at the web as a whole - how info ended up organizing itself organically, without any strict consensus.
+
+in the web 1.0 era individual websites were standalone nodes that dealt with info organization themselves, sometimes in unique ways - the info on them overlaps with other nodes,
+there were tons of links between the nodes themselves - those 88x31 buttons and other banner formats - they literally let you surf the web - quickly jump between completely different info spaces, each with a different, sometimes unique structure.
+but connections between the thoughts themselves were generally pretty much nonexistent, apart from the occasional link.
+
+with the arrival of... web 2.0 - a significant portion of the info on the internet started accumulating within large platforms whose very architecture dictated the structure of the info.
+
+typically you end up with something like a registry system (kinda like the windows registry): there are accounts within a platform, content is attached to them,
+the content itself may be decomposable into individually addressable fragments of info (article headings, youtube timestamps etc.), and often there's
+additional info attached to the content in the form of comments, as well as connections between them.
+
+in a way the topology of the web has changed - a huge number of entities and connections between them now accumulate within individual platforms,
+and surfing the web itself often boils down to surfing within one or two platforms rather than across the web as a whole.
+
+web1 and web2 end up having the same problem as books - the same info is duplicated across n different representations, within different entities, accounts, websites, platforms, with barely any links at the level of the thoughts themselves.
+
+in this regard some web 3.0 concepts kinda resemble a return to the architecture of web 1.0 with its relatively standalone nodes and an attempt to rethink how the connections between them work.
+
+but there's no real understanding of how web 3.0 should work yet - it's taking shape, being discussed, what's already there hasn't really been put through its paces, some of it hasn't even been understood by the masses,
+these concepts will be dealing with the very same issues of granularity, info duplication and organization of semantic relationships,
+which can be observed in pretty much every attempt humans make at managing info and typically aren't even considered a problem.
+
+# # knowledge proxy
+
+cuz the emergence of yet another representation of already existing info isn't necessarily pointless.
+
+when we feel like figuring something out - we head to the internet - to see how other people have already figured it out, instead of digging into some topic ourselves from scratch.
+
+in a way, with this approach - we're just trying to inherit someone else's experience through their abstractions, their understanding, the results of their reasoning, their attitudes and opinions.
+
+and the ppl churning out such representations (guides-articles-vids etc.) could be called knowledge proxies.
+
+which is good - different people bring different thoughts to the same topics, but there's this thing with web2:
+if we look at relatively active youtube channels for instance - the initial driving force behind content generation is often the need to keep the channel active, to farm stats, run ads etc..
+
+like, some dude needs to put out a vid, picks a +- interesting topic related to the channel's niche, chews up some info from the interwebs (and nowadays from neural nets too) and spits out yet another representation of that info,
+often contributing no new thoughts, and perhaps even degrading the existing ones due to a lack of genuine interest.
+
+in contrast, there are dudes who've been digging into a topic they're genuinely interested in for years, then suddenly get inspired and drop some incredible vid once every few years, which might actually contain some interesting thoughts.
+
+so web2 gives rise to a problem with the generation of representations - one dude has something to say and therefore makes a vid, another dude needs to make a vid and therefore looks for something to say - and typically the latter's representation
+will be an order of magnitude worse in quality.
+
+on top of that, we've now got neural nets that have made their way into search engines themselves (like ai overview in google).
+\- they can instantly generate a representation of info that might actually be useful and convenient in practice, but instead of independently analyzing several pages(representations) on the same topic,
+whose authors may have arrived at different conclusions and described the same info in different words - we get a single *convenient* knowledge proxy based on our request, without going through the process of comparing
+other people's thoughts, understanding and context ourselves to form our own solid understanding of that info.
+
+outsourcing of management all over again, where we're outsourcing part of the process of synthesizing our own understanding of info from its already existing representations.
+
+# # information redundancy
+
+? how accurate is it then to call all this info duplication?
+
+even this writeup - yet another representation of info that most likely already exists, and most of these individual thoughts are probably somewhere on the internet, or some neural net could quickly generate them.
+
+but if we try decomposing it - how much info gets fucking lost in the process? can this longread even be decomposed? what about other longreads? what about any other article/vid/book?
+
+what's meant by the same info then, if info + overhead == unique info && we need the same info to exist with different overhead, to work with it in different contexts and generate new connections?
+
+even if we manage to break info down into granular units to get rid of its duplication - the very way humans interact with info will still give rise to its duplication across different representations.
+
+what are we even optimizing here?
