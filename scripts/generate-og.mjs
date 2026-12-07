@@ -36,7 +36,7 @@ export default async function generateOG({ config, model }) {
       if (!response.ok) throw new Error(`[generate-og] Background HTTP ${response.status}: ${source}`);
       source = Buffer.from(await response.arrayBuffer());
     }
-    background = await sharp(source).resize(W, H, { fit: 'cover' }).png().toBuffer();
+    background = await sharp(source).resize(W, H, { fit: 'cover', kernel: 'nearest' }).png().toBuffer();
   }
   const siteLines = await wrapText(siteName, {
     font, size: sizes.site, bold: true, maxWidth: W - 132, maxLines: 2,
